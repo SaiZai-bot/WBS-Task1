@@ -1,0 +1,71 @@
+CRITICAL - 2025-09-27 03:59:57 --> ErrorException: Undefined variable $title
+[Method: GET, Route: product]
+in APPPATH/Views/include/head_view.php on line 10.
+ 1 APPPATH/Views/include/head_view.php(10): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $title', '/Applications/XAMPP/xamppfiles/htdocs/tw32/app/Views/include/head_view.php', 10)
+ 2 SYSTEMPATH/View/View.php(226): include('/Applications/XAMPP/xamppfiles/htdocs/tw32/app/Views/include/head_view.php')
+ 3 SYSTEMPATH/View/View.php(229): CodeIgniter\View\View->{closure:CodeIgniter\View\View::render():223}()
+ 4 SYSTEMPATH/Common.php(1167): CodeIgniter\View\View->render('include/head_view', [], true)
+ 5 APPPATH/Controllers/Product.php(17): view('include/head_view', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Product->index()
+ 7 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Product))
+ 8 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH/rewrite.php(44): require_once('/Applications/XAMPP/xamppfiles/htdocs/tw32/public/index.php')
+CRITICAL - 2025-09-27 04:28:20 --> ErrorException: Undefined variable $product
+[Method: GET, Route: product/view/1]
+in APPPATH/Views/product_view.php on line 7.
+ 1 APPPATH/Views/product_view.php(7): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $product', '/Applications/XAMPP/xamppfiles/htdocs/tw32/app/Views/product_view.php', 7)
+ 2 SYSTEMPATH/View/View.php(226): include('/Applications/XAMPP/xamppfiles/htdocs/tw32/app/Views/product_view.php')
+ 3 SYSTEMPATH/View/View.php(229): CodeIgniter\View\View->{closure:CodeIgniter\View\View::render():223}()
+ 4 SYSTEMPATH/Common.php(1167): CodeIgniter\View\View->render('product_view', [], true)
+ 5 APPPATH/Controllers/Product.php(51): view('product_view')
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Product->view()
+ 7 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Product))
+ 8 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH/rewrite.php(44): require_once('/Applications/XAMPP/xamppfiles/htdocs/tw32/public/index.php')
+CRITICAL - 2025-09-27 04:30:40 --> ErrorException: Undefined variable $id
+[Method: GET, Route: product/view/1]
+in APPPATH/Controllers/Product.php on line 50.
+ 1 APPPATH/Controllers/Product.php(50): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $id', '/Applications/XAMPP/xamppfiles/htdocs/tw32/app/Controllers/Product.php', 50)
+ 2 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Product->view()
+ 3 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Product))
+ 4 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH/rewrite.php(44): require_once('/Applications/XAMPP/xamppfiles/htdocs/tw32/public/index.php')
+CRITICAL - 2025-09-27 04:38:23 --> ErrorException: Trying to access array offset on null
+[Method: GET, Route: product/view/1]
+in APPPATH/Views/product_view.php on line 7.
+ 1 APPPATH/Views/product_view.php(7): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Trying to access array offset on null', '/Applications/XAMPP/xamppfiles/htdocs/tw32/app/Views/product_view.php', 7)
+ 2 SYSTEMPATH/View/View.php(226): include('/Applications/XAMPP/xamppfiles/htdocs/tw32/app/Views/product_view.php')
+ 3 SYSTEMPATH/View/View.php(229): CodeIgniter\View\View->{closure:CodeIgniter\View\View::render():223}()
+ 4 SYSTEMPATH/Common.php(1167): CodeIgniter\View\View->render('product_view', [], true)
+ 5 APPPATH/Controllers/Product.php(67): view('product_view', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Product->view()
+ 7 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Product))
+ 8 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH/rewrite.php(44): require_once('/Applications/XAMPP/xamppfiles/htdocs/tw32/public/index.php')
+CRITICAL - 2025-09-27 04:41:15 --> ErrorException: Undefined variable $product
+[Method: GET, Route: product/edit/1]
+in APPPATH/Views/productEdit_view.php on line 7.
+ 1 APPPATH/Views/productEdit_view.php(7): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $product', '/Applications/XAMPP/xamppfiles/htdocs/tw32/app/Views/productEdit_view.php', 7)
+ 2 SYSTEMPATH/View/View.php(226): include('/Applications/XAMPP/xamppfiles/htdocs/tw32/app/Views/productEdit_view.php')
+ 3 SYSTEMPATH/View/View.php(229): CodeIgniter\View\View->{closure:CodeIgniter\View\View::render():223}()
+ 4 SYSTEMPATH/Common.php(1167): CodeIgniter\View\View->render('productEdit_view', [], true)
+ 5 APPPATH/Controllers/Product.php(41): view('productEdit_view')
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Product->edit()
+ 7 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Product))
+ 8 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH/rewrite.php(44): require_once('/Applications/XAMPP/xamppfiles/htdocs/tw32/public/index.php')

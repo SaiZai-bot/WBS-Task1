@@ -5,7 +5,7 @@ class Index extends BaseController {
     public function index() {
         $data = array(
             'title' => 'TW32 App - Welcome',
-            'name' => 'JayCeppp'
+            'name' => 'Don Zaimone'
         );
 
         return view('include/head_view', $data)
